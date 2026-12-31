@@ -3,19 +3,30 @@ import { cvData } from "../constants/cvData";
 
 export default function BentoCV() {
   const experienceData = cvData.filter((item) => item.type === "experience");
+  const projectsData = cvData.filter((item) => item.type === "project");
   const educationData = cvData.filter((item) => item.type === "education");
 
   return (
     <div className="section-space-sm bg-white pt-2 sm:pt-4">
       <div className="page-shell">
         <div className="grid gap-x-10 gap-y-12 lg:grid-cols-2 lg:grid-rows-2">
-          <CvCard title="Working Experience" className="lg:row-span-2">
-            <div className="space-y-5">
-              {experienceData.map((item) => (
-                <ExperienceComponent key={item.id} {...item} />
-              ))}
-            </div>
-          </CvCard>
+          <div className="space-y-12 lg:row-span-2">
+            <CvCard title="Work Experience">
+              <div className="space-y-5">
+                {experienceData.map((item) => (
+                  <ExperienceComponent key={item.id} {...item} />
+                ))}
+              </div>
+            </CvCard>
+
+            <CvCard title="Projects">
+              <div className="space-y-5">
+                {projectsData.map((item) => (
+                  <ExperienceComponent key={item.id} {...item} />
+                ))}
+              </div>
+            </CvCard>
+          </div>
 
           <CvCard title="Education">
             <div className="space-y-5">
@@ -25,7 +36,7 @@ export default function BentoCV() {
             </div>
           </CvCard>
 
-          <CvCard title="Language" className="lg:col-start-2 lg:row-start-2">
+          <CvCard title="Languages" className="lg:col-start-2 lg:row-start-2">
             <div className="space-y-5">
               <div className="py-1">
                 <p className="font-urbanist text-2xl font-semibold text-[#270400]">
@@ -40,7 +51,7 @@ export default function BentoCV() {
                   English
                 </p>
                 <p className="font-manrope mt-1 text-base text-[#270400]/75">
-                  Cambridge English: B2 First (FCE)
+                  C1
                 </p>
               </div>
             </div>

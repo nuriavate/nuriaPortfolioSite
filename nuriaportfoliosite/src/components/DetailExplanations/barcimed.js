@@ -12,18 +12,18 @@ export default function Barcimed() {
     const processItems = [
         {
             imageSrc: "/imatges/Barcimed/taskflow.png",
-            title: "1. Taskflow",
-            text: "I created a taskflow representing the steps a user goes through to complete a level in the app",
+            title: "1. Task Flow",
+            text: "I created a task flow representing the steps a user goes through to complete a level in the app.",
         },
         {
             imageSrc: "/imatges/Barcimed/userflow.png",
-            title: "2. Userflow",
+            title: "2. User Flow",
             text: "I illustrated the user journeys and information architecture with Figma.",
         },
         {
             imageSrc: "/imatges/Barcimed/wireframes.png",
             title: "3. Wireframes",
-            text: "Low fidelity wireframes to validate hierarchy and navigation.",
+            text: "Low-fidelity wireframes to validate hierarchy and navigation.",
         },
         {
             imageSrc: "/imatges/Barcimed/components.jpg",
@@ -32,8 +32,8 @@ export default function Barcimed() {
         },
         {
             imageSrc: "/imatges/Barcimed/highfid.png",
-            title: "5.High-Fidelity Prototype",
-            text: "The high-fidelity prototype has a clean, colorful, minimalist style highlighting the gamified elements.",
+            title: "5. High-Fidelity Prototype",
+            text: "The high-fidelity prototype has a clean, colourful, minimalist style highlighting the gamified elements.",
         },
     ];
 
@@ -41,7 +41,7 @@ export default function Barcimed() {
         {
             imageSrc: "/imatges/Barcimed/characters.jpg",
             title: "1. Characters",
-            text: "I created the characters with a minimalist and vectorial design with Figma and Illustrator.",
+            text: "I created the characters with a minimalist vector design in Figma and Illustrator.",
         },
         {
             imageSrc: "/imatges/Barcimed/scenes.png",
@@ -62,7 +62,7 @@ export default function Barcimed() {
     return (
         <div>
             <DetailSection titleh1={"About the Project"} rightContent={<p className="font-manrope">Barcimed is my Final Degree Project and winner of an Extraordinary Award. It is an immersive, gamified experience that combines narrative and geolocation, engages young audiences, motivates learning, and sparks interest in the city’s history.</p>}></DetailSection>
-              <VideoEmbed videoId="H1n5DJwscIk"></VideoEmbed>
+              <VideoEmbed videoId="H1n5DJwscIk" title="Barcimed"></VideoEmbed>
               <hr className="my-4 border-t border-[#270400]/10" />
             <DetailSection
                 titleh1="Problem Statement"
@@ -92,7 +92,7 @@ export default function Barcimed() {
                 <img
                     className="block h-auto w-full"
                     src="/imatges/Barcimed/public.png"
-                    alt="Barcimed target audience graphic"
+                    alt="User persona of Carla, a 22-year-old graphic design student, with her biography, goals, skills, motivations and frustrations"
                 />
             </div>
             <hr className="my-4 border-t border-[#270400]/10" />
@@ -120,7 +120,7 @@ export default function Barcimed() {
                         <img
                             className="relative z-10 block h-auto w-full pointer-events-none select-none"
                             src="/imatges/phone2.png"
-                            alt="Phone frame horizontal"
+                            alt=""
                         />
                     </div>
                 </div>
@@ -133,12 +133,12 @@ export default function Barcimed() {
             <DetailSection titleh1="Visual Design"
                 rightContent={
                     <div>
-                        <p className="font-manrope">The visual design is inspired by the natural colors of the city during that period: blues representing the sea, browns for houses and wood, and orange used for contrast. The typography combines a Gothic-style typeface with a pirate-inspired font, along with Futura for readable body text.</p>
+                        <p className="font-manrope">The visual design is inspired by the natural colours of the city during that period: blues representing the sea, browns for houses and wood, and orange used for contrast. The typography combines a Gothic-style typeface with a pirate-inspired font, along with Futura for readable body text.</p>
                     </div>
                 } />
-            <DoubleImage src1={"/imatges/Barcimed/colors.png"} src2={"/imatges/Barcimed/fonts.png"}></DoubleImage>
+            <DoubleImage src1={"/imatges/Barcimed/colors.png"} src2={"/imatges/Barcimed/fonts.png"} alt1={"Barcimed colour palette: teals, orange, beiges, ochre and olive green"} alt2={"Barcimed type scale: Pirata One for headlines and Futura for titles and body text"}></DoubleImage>
             <hr className="space-y-4 border-t border-[#270400]/10" />
-            <DetailSection titleh1={"The 360 video production"} rightContent={<p></p>}></DetailSection>
+            <DetailSection titleh1={"360° Video Production"} rightContent={<p></p>}></DetailSection>
             <ProcessCarousel items={processItems2}></ProcessCarousel>
             <div className="mx-auto mt-8 w-full max-w-7xl px-6 lg:px-8">
                 <div className="mx-auto w-full max-w-[560px] lg:max-w-[680px]">
@@ -158,7 +158,7 @@ export default function Barcimed() {
                         <img
                             className="relative z-10 block h-auto w-full pointer-events-none select-none"
                             src="/imatges/phone.png"
-                            alt="Phone frame horizontal"
+                            alt=""
                         />
                     </div>
                 </div>
@@ -169,12 +169,12 @@ export default function Barcimed() {
                 </p>
             </div>
             <hr className="space-y-4 border-t border-[#270400]/10" />
-            <DetailSection titleh1="User testing and Results"
+            <DetailSection titleh1="User Testing and Results"
                 rightContent={
                     <div className=" space-y-4">
                         <p className="font-manrope">To validate the project, I conducted testing with three target users. Although the sample was small, it provided valuable qualitative insights about the experience. Participants followed the proposed route using the app and completed a feedback form assessing key aspects of the project.</p>
                         <p className="font-manrope"><span className="font-semibold">Positive outcomes: </span>
-                            The experience was immersive and engaging, with 360° videos and sound design particularly appreciated. The minimalist, colorful design and narrative encouraged exploration, and users reported learning about Barcelona’s history. Informational cards were valued for allowing flexible, pressure-free learning, and participants said they would recommend the experience to others.</p>
+                            The experience was immersive and engaging, with 360° videos and sound design particularly appreciated. The minimalist, colourful design and narrative encouraged exploration, and users reported learning about Barcelona’s history. Informational cards were valued for allowing flexible, pressure-free learning, and participants said they would recommend the experience to others.</p>
                         <p className="font-manrope"><span className="font-semibold">Areas for improvement:</span> Feedback highlighted usability and navigation issues, including unclear starting points and route guidance. Suggestions included enhancing the map, redesigning the route for efficiency, providing an overview of the journey, and making informational cards more interactive with visual or audio elements.</p>
                     </div>
                 } />

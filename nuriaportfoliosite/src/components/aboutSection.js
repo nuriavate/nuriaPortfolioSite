@@ -25,13 +25,13 @@ export default function AboutSection() {
             About me
           </p>
           <h2 className={SECTION_TITLE_CLASS}>
-            Hi! I&apos;m Nuria
+            Hi! I&apos;m Núria
           </h2>
 
           <p className={`mt-6 ${SECTION_BODY_CLASS}`}>
-            I&apos;m a Digital Product Designer graduated in Multimedia from
+            I&apos;m a Digital Product Designer with a degree in Multimedia from
             CITM UPC. During my studies I worked on projects across UX/UI,
-            front-end, graphic design, videogame art and motion design.
+            front-end, graphic design, video game art and motion design.
           </p>
           <p className={`mt-5 ${SECTION_BODY_SECONDARY_CLASS}`}>
             I enjoy building clear, engaging and memorable experiences with a
@@ -58,7 +58,7 @@ export default function AboutSection() {
               className="absolute -left-6 -top-6 h-24 w-24 rounded-full bg-[#E63A27]/10 blur-2xl transition-transform duration-700 ease-out hover:scale-110"
             />
             <img
-              alt="Portrait of Nuria"
+              alt="Portrait of Núria, smiling, with the Danube and Budapest behind her"
               src="/imatges/me.jpg"
               className="w-full rounded-[1.2rem] bg-[#270400] object-cover shadow-[0_24px_70px_-45px_rgba(39,4,0,0.35)] transition-transform duration-700 ease-out hover:-translate-y-1 hover:scale-[1.01]"
             />

@@ -51,7 +51,7 @@ function Home() {
               ></LinkButton>
               <LinkButton
                 src="https://www.linkedin.com/in/n%C3%BAria-vaquero-tell"
-                text={"Linkedin"}
+                text={"LinkedIn"}
               ></LinkButton>
             </div>
           }

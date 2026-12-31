@@ -18,9 +18,11 @@ export default function AwardCard({ title, issuer, descript }) {
             {issuer}
           </p>
 
-          <p className="mt-2 font-manrope text-base leading-7 text-[#270400]/78">
-            {descript}
-          </p>
+          {descript && (
+            <p className="mt-2 font-manrope text-base leading-7 text-[#270400]/78">
+              {descript}
+            </p>
+          )}
         </div>
 
       </div>

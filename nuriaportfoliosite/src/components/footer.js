@@ -9,7 +9,7 @@ export default function Footer() {
             <Link to="/" className="inline-block">
               <img
                 src="/imatges/white_logo.png"
-                alt="Logo"
+                alt="Núria Vaquero, home"
                 className="h-8 w-auto"
               />
             </Link>
@@ -21,13 +21,13 @@ export default function Footer() {
 
           <nav className="flex max-w-md flex-wrap gap-x-8 gap-y-4 text-sm font-medium">
             <Link
-              to="/projects?uxui"
+              to="/projects?cat=uxui"
               className="font-manrope text-white transition hover:text-[#E63A27]"
             >
               UX/UI Design
             </Link>
             <Link
-              to="/projects?vdxr"
+              to="/projects?cat=vdxr"
               className="font-manrope text-white transition hover:text-[#E63A27]"
             >
               Videogames & XR
@@ -49,12 +49,12 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col gap-4 border-t border-white/10 pt-6 text-sm text-white md:flex-row md:items-center md:justify-between">
           <p className="font-manrope">
-            (c) {new Date().getFullYear()} Nuria Vaquero. All rights reserved.
+            (c) {new Date().getFullYear()} Núria Vaquero. All rights reserved.
           </p>
 
           <div className="flex flex-wrap gap-6">
             <a
-              href="https://www.linkedin.com"
+              href="https://www.linkedin.com/in/n%C3%BAria-vaquero-tell"
               target="_blank"
               rel="noreferrer"
               className="font-manrope transition hover:text-[#E63A27]"
@@ -62,7 +62,7 @@ export default function Footer() {
               LinkedIn
             </a>
             <a
-              href="https://github.com"
+              href="https://github.com/nuriavt1"
               target="_blank"
               rel="noreferrer"
               className="font-manrope transition hover:text-[#E63A27]"

@@ -29,18 +29,18 @@ export default function BookEcho() {
         },
         {
             imageSrc: "/imatges/BookEcho/highfid.png",
-            title: "4. High Fidelity Prototype",
+            title: "4. High-Fidelity Prototype",
             text: "A high-fidelity prototype was built to test key interactions and user experience.",
         },
         {
             imageSrc: "/imatges/BookEcho/code.png",
-            title: "5.Development",
-            text: "Built with React Native. Integrated: Google Books API for book data and Supabase for user content.",
+            title: "5. Development",
+            text: "Built with React Native, integrating the Google Books API for book data and Supabase for user content.",
         },
     ];
     return (
         <div>
-            <DetailSection titleh1={"About the project"} rightContent={<p className="font-manrope">BookEcho is a mobile app for readers that helps users track their reading activity. It also encourages users to discover new books, share opinions with other readers, and stay motivated through challenges and rewards.
+            <DetailSection titleh1={"About the Project"} rightContent={<p className="font-manrope">BookEcho is a mobile app for readers that helps users track their reading activity. It also encourages users to discover new books, share opinions with other readers, and stay motivated through challenges and rewards.
                 The goal of BookEcho is to transform reading into an interactive and personalised experience, offering useful tools to manage a personal library.
             </p>}></DetailSection>
             <hr className="my-4 border-t border-[#270400]/10" />
@@ -57,7 +57,7 @@ export default function BookEcho() {
                         <p className="font-manrope">When a new user first opens the app, they create a profile and go through a guided onboarding. This introduces them to the main features and ensures their data is saved for a personalised experience.</p>
                     </div>
                 </div>
-                  <FullImage src={"/imatges/BookEcho/inici.png"}></FullImage>
+                  <FullImage src={"/imatges/BookEcho/inici.png"} alt={"Four BookEcho screens: splash, onboarding, sign up and log in"}></FullImage>
             </div>
 
             <div className="w-full mx-auto mt-12 max-w-7xl px-6 lg:px-8">
@@ -67,17 +67,17 @@ export default function BookEcho() {
                         <p className="font-manrope">Users can organise books into three categories: To Read, Reading, and Read. They can also create custom lists.</p>
                     </div>
                 </div>
-                  <FullImage src={"/imatges/BookEcho/llistes.png"}></FullImage>
+                  <FullImage src={"/imatges/BookEcho/llistes.png"} alt={"Four BookEcho screens: book details, saving a book to a list, the library and a custom list"}></FullImage>
             </div>
             <div className="w-full mx-auto mt-12 max-w-7xl px-6 lg:px-8">
                 <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-start lg:gap-8">
                     <div className="space-y-3">
-                        <h1 className="font-urbanist text-3xl font-semibold tracking-tight text-[#270400] sm:text-2xl">Search and adding books</h1>
+                        <h1 className="font-urbanist text-3xl font-semibold tracking-tight text-[#270400] sm:text-2xl">Searching and Adding Books</h1>
                         <p className="font-manrope">Users can search for books or add their own manually or via OCR.</p>
                     </div>
 
                 </div>
-                <FullImage src={"/imatges/BookEcho/search.png"}></FullImage>
+                <FullImage src={"/imatges/BookEcho/search.png"} alt={"Four ways to add a book in BookEcho: by ISBN, manually, by scanning the cover and by searching"}></FullImage>
             </div>
 
             <div className="w-full mx-auto mt-12 max-w-7xl px-6 lg:px-8">
@@ -88,7 +88,7 @@ export default function BookEcho() {
                     </div>
 
                 </div>
-                <FullImage src={"/imatges/BookEcho/ressenya.png"}></FullImage>
+                <FullImage src={"/imatges/BookEcho/ressenya.png"} alt={"Four BookEcho screens: rating a book, reading reviews, a full review and editing a review"}></FullImage>
             </div>
 
             <div className="w-full mx-auto mt-12 max-w-7xl px-6 lg:px-8">
@@ -96,26 +96,26 @@ export default function BookEcho() {
                     <div className="space-y-3">
                         <h1 className="font-urbanist text-3xl font-semibold tracking-tight text-[#270400] sm:text-2xl">Challenges and Rewards</h1>
                         <p className="font-manrope">The app includes periodic reading challenges that encourage users to stay active. Users are rewarded with badges.
-                            Share: Users can share books with friends.</p>
+                            Users can also share books with friends.</p>
                     </div>
 
                 </div>
-                <FullImage src={"/imatges/BookEcho/reptes.png"}></FullImage>
+                <FullImage src={"/imatges/BookEcho/reptes.png"} alt={"Four BookEcho screens: home, profile, reading challenges in progress and trophies"}></FullImage>
             </div>
             <hr className="my-4 border-t border-[#270400]/10" />
             <ProcessCarousel items={processItems}></ProcessCarousel>
             <hr className="my-4 border-t border-[#270400]/10" />
             <DetailSection titleh1={"Visual Design"} rightContent={<p className="font-manrope">The design is built around a fresh palette dominated by turquoise green, with coral and yellow accents that add contrast and visual dynamism. Light backgrounds reinforce a sense of clarity and cleanliness. Urbanist is used for headings, providing presence and modernity, while Raleway is applied to body text, ensuring elegance and strong readability.
             </p>}></DetailSection>
-            <DoubleImage src1={"/imatges/BookEcho/colors.png"} src2={"/imatges/BookEcho/font.png"}></DoubleImage>
+            <DoubleImage src1={"/imatges/BookEcho/colors.png"} src2={"/imatges/BookEcho/font.png"} alt1={"BookEcho colour palette: orange, turquoise green, yellow and greys, with green, purple and pink as secondary colours"} alt2={"BookEcho type styles for headlines, subtitles, body text, buttons, labels and footer"}></DoubleImage>
             <hr className="my-4 border-t border-[#270400]/10" />
             <DetailSection titleh1={"Results"} rightContent={
                 <ul className="font-manrope">
                     <li>- Gamification helped users stay motivated.</li>
                     <li>- Organised lists improved reading consistency.</li>
-                    <li>- Learned how design and reward influence habits.</li>
+                    <li>- I learned how design and rewards influence habits.</li>
                 </ul>}></DetailSection>
-<VideoEmbed videoId={"bruBCcbozaA"}></VideoEmbed>
+<VideoEmbed videoId={"bruBCcbozaA"} title="BookEcho"></VideoEmbed>
                             <hr className="space-y-4 border-t border-[#270400]/10" />
                             <RelatedProjects items={homeProjects} />
         </div>

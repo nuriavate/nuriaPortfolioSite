@@ -1,5 +1,5 @@
 import { CodeBracketIcon } from "@heroicons/react/20/solid";
-import { PaintBrushIcon, FaceSmileIcon } from "@heroicons/react/24/outline";
+import { ComputerDesktopIcon, PaintBrushIcon } from "@heroicons/react/24/outline";
 
 export default function SkillsSection() {
   return (
@@ -11,38 +11,34 @@ export default function SkillsSection() {
 
         <div className="mt-10 grid gap-x-10 gap-y-10 lg:grid-cols-3">
           <SkillCard
-            icon={<PaintBrushIcon className="h-8 w-8 text-[#270400]" aria-hidden="true" />}
+            icon={<ComputerDesktopIcon className="h-8 w-8 text-[#270400]" aria-hidden="true" />}
             title="Software"
           >
-            <Block
-              label="Design, UX & UI"
-              text="Figma, Github, Illustrator, Indesign"
-            />
-            <Block
-              label="Image and video editing"
-              text="Da Vinci Resolve, Photoshop, After Effects, Premiere, Maya"
-            />
+            <SkillText>
+              Figma, FigJam, Photoshop, Illustrator, After Effects, Premiere,
+              DaVinci Resolve, Maya, Unity, Notion, GitHub, Claude
+            </SkillText>
           </SkillCard>
 
           <SkillCard
-            icon={<CodeBracketIcon className="h-8 w-8 text-[#270400]" />}
-            title="Programming Languages"
+            icon={<CodeBracketIcon className="h-8 w-8 text-[#270400]" aria-hidden="true" />}
+            title="Front-end"
           >
-            <Block
-              label="Frequent use"
-              text="CSS, HTML, JS, React, React Native"
-            />
-            <Block label="Used in the past" text="PHP, SQL, Flutter, Dart" />
+            <SkillText>
+              HTML, CSS, JavaScript, React, React Native, Flutter, Dart, SQL,
+              PHP
+            </SkillText>
           </SkillCard>
 
           <SkillCard
-            icon={<FaceSmileIcon className="h-8 w-8 text-[#270400]" aria-hidden="true" />}
-            title="Interpersonal Skills"
+            icon={<PaintBrushIcon className="h-8 w-8 text-[#270400]" aria-hidden="true" />}
+            title="Design"
           >
-            <p className="font-manrope text-base leading-7 text-[#270400]/78">
-              Flexible, communicative, self starter, creative problem solver,
-              empathy, and detail-oriented.
-            </p>
+            <SkillText>
+              UX Research, User Flows, Wireframing, Prototyping, Responsive
+              Design, Design Systems, Interaction Design, Information
+              Architecture, Accessibility, Usability Testing
+            </SkillText>
           </SkillCard>
         </div>
       </div>
@@ -62,15 +58,10 @@ function SkillCard({ icon, title, children }) {
   );
 }
 
-function Block({ label, text }) {
+function SkillText({ children }) {
   return (
-    <div>
-      <p className="font-manrope text-base font-semibold text-[#270400]">
-        {label}
-      </p>
-      <p className="font-manrope mt-2 text-base leading-7 text-[#270400]/78">
-        {text}
-      </p>
-    </div>
+    <p className="font-manrope text-base leading-7 text-[#270400]/78">
+      {children}
+    </p>
   );
 }

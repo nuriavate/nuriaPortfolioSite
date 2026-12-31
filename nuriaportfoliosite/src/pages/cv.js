@@ -13,12 +13,12 @@ function Cv() {
         rightContent={
           <div className="pt-2">
             <h3 className="font-urbanist text-3xl font-semibold text-[#270400]">
-              Nuria Vaquero Tell
+              Núria Vaquero Tell
             </h3>
             <p className="font-manrope mt-4 text-base leading-7 text-[#270400]/80">
               Born 7 February 2003, NJ, USA
               <br />
-              Living and raised in Barcelona, Spain
+              Raised and living in Barcelona, Spain
             </p>
 
             <div className="mt-6 border-t border-[#270400]/10 pt-5">
@@ -28,8 +28,8 @@ function Cv() {
                 text={"nvaquerot@gmail.com"}
               />
               <LinkButton
-                src="https://www.linkedin.com/in/nuria-vaquero-tell"
-                text={"Linkedin"}
+                src="https://www.linkedin.com/in/n%C3%BAria-vaquero-tell"
+                text={"LinkedIn"}
               />
             </div>
           </div>
@@ -50,25 +50,29 @@ function Cv() {
         <div className="page-shell">
           <div className="max-w-3xl">
             <h1 className="font-urbanist text-4xl font-semibold text-[#270400]">
-              Awards and Recognitions
+              Achievements and Awards
             </h1>
           </div>
 
           <div className="mt-10 space-y-5">
             <AwardCard
-              title="Extraordinary TFG Award (2025)"
-              issuer="CITM UPC"
+              title="Honourable Mention (Accèssit), 9th Gaudeamus Projecta Awards (2026)"
+              issuer="Col·legi Oficial de Disseny Gràfic de Catalunya (CODGC)"
+            />
+            <AwardCard
+              title="Extraordinary Bachelor's Thesis Award (2026)"
+              issuer="CITM - Universitat Politècnica de Catalunya (UPC)"
               descript="Awarded Best Final Degree Project for quality, dedication, and rigor."
             />
             <AwardCard
               title="1st Place Hackathon Giravolt Award (2022)"
               issuer="Dept. of Culture, Generalitat de Catalunya & UPC"
-              descript="Awarded for best cultural tech project promoting Catalan cultural heritage"
+              descript="Awarded for best cultural tech project promoting Catalan cultural heritage."
             />
             <AwardCard
               title="Premi Recerca Jove (PRJ 2021)"
               issuer="Generalitat de Catalunya"
-              descript="Awarded for High School Final Research Project"
+              descript="Awarded for my high school final research project."
             />
           </div>
         </div>

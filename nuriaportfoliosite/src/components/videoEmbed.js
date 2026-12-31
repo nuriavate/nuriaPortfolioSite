@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export default function VideoEmbed({ videoId }) {
+export default function VideoEmbed({ videoId, title }) {
   const [play, setPlay] = useState(false);
 
   return (
@@ -13,7 +13,7 @@ export default function VideoEmbed({ videoId }) {
       >
         <img
           src={`https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`}
-          alt="Video preview"
+          alt={title ? `Play video: ${title}` : "Play video"}
           className="h-full w-full object-cover"
         />
 
@@ -28,7 +28,7 @@ export default function VideoEmbed({ videoId }) {
     ) : (
       <iframe
         src={`https://www.youtube.com/embed/${videoId}?autoplay=1`}
-        title="YouTube video"
+        title={title || "YouTube video"}
         className="h-full w-full"
         frameBorder="0"
         allow="autoplay; encrypted-media"

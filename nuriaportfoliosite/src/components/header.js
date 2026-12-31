@@ -43,7 +43,7 @@ const navigation = [
         <nav aria-label="Global" className="flex items-center justify-between p-6 lg:px-8">
           <div className="flex lg:flex-1">
             <Link to="/" className="-m-1.5 p-1.5">
-              <img alt="Logo" src="/imatges/red_logo.svg" className="h-10 w-auto lg:h-8" />
+              <img alt="Núria Vaquero, home" src="/imatges/red_logo.svg" className="h-10 w-auto lg:h-8" />
             </Link>
           </div>
 
@@ -105,7 +105,7 @@ const navigation = [
                   <DialogPanel className="w-full overflow-y-auto bg-[#E63A27] p-6 shadow-2xl sm:max-w-sm sm:ring-1 sm:ring-gray-900/10">
                     <div className="flex items-center justify-between">
                       <Link to="/" className="-m-1.5 p-1.5" onClick={() => setMobileMenuOpen(false)}>
-                        <img alt="Logo" src="/imatges/white_logo.png" className="h-10 w-auto" />
+                        <img alt="Núria Vaquero, home" src="/imatges/white_logo.png" className="h-10 w-auto" />
                       </Link>
 
                       <button
