@@ -24,7 +24,7 @@ export default function Trescat() {
             <hr className="my-4 border-t border-[#270400]/10" />
             <DetailSection titleh1={"Target Audience"} rightContent={<p className="font-manrope">The target audience was the Catalan population across all age groups. However, the project placed special emphasis on young people, who showed the lowest retention rates. Considering users of all ages and backgrounds was essential to ensure inclusivity and avoid exclusion.
             </p>} />
-            <FullImage src="/imatges/3cat/protopersona.png" alt={"Proto-persona of Victòria Puig Peller, 32, a regular OTT platform user who enjoys board games and discovering new content"}></FullImage>
+            <FullImage src="/imatges/3cat/protopersona.webp" alt={"Proto-persona of Victòria Puig Peller, 32, a regular OTT platform user who enjoys board games and discovering new content"}></FullImage>
             <hr className="my-4 border-t border-[#270400]/10" />
             <DetailSection titleh1={"Process"} rightContent={
                 <div className="grid gap-y-4 font-manrope">
@@ -36,7 +36,7 @@ export default function Trescat() {
                         <li><span class="font-bold">Consolidation:</span> We built the final prototype with the selected ideas and presented it.</li>
                     </ol>                   
                 </div>} />
-                <FullImage src="/imatges/3cat/steps.png" alt={"Diagram of the four project phases: first research, first ideation, iteration phases and consolidation"}></FullImage>
+                <FullImage src="/imatges/3cat/steps.webp" alt={"Diagram of the four project phases: first research, first ideation, iteration phases and consolidation"}></FullImage>
             <hr className="my-4 border-t border-[#270400]/10" />
             <DetailSection titleh1={"Final Ideas"} rightContent={<p className="font-manrope">The final features address different user needs, enhancing exploration, motivation, personalisation, and interaction with the content. As a result, they increase overall user engagement with the platform.
             </p>} />
@@ -116,7 +116,7 @@ export default function Trescat() {
             <DetailSection titleh1={"Usability Test"} rightContent={<div className="font-manrope"><p>We conducted a usability test with five users to evaluate the emotion-based search engine, the game Atrapa'm si pots, and the overall layout. Participants were asked to search for content based on their current emotion and interact with the game to assess usability and engagement.
             </p></div>}></DetailSection>
 
-            <FullImage src={"/imatges/3cat/usabilitytest.jpg"} alt={"Six photos of the prototype on a monitor, following the emotion-based search from the home screen to the recommendations"}></FullImage>
+            <FullImage src={"/imatges/3cat/usabilitytest.webp"} alt={"Six photos of the prototype on a monitor, following the emotion-based search from the home screen to the recommendations"}></FullImage>
             <hr className="my-4 border-t border-[#270400]/10" />
             <DetailSection titleh1={"Results"} rightContent={<div>
                 <ul className="font-manrope">

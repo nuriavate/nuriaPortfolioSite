@@ -59,7 +59,7 @@ export default function AboutSection() {
             />
             <img
               alt="Portrait of Núria, smiling, with the Danube and Budapest behind her"
-              src="/imatges/me.jpg"
+              src="/imatges/me.webp"
               className="w-full rounded-[1.2rem] bg-[#270400] object-cover shadow-[0_24px_70px_-45px_rgba(39,4,0,0.35)] transition-transform duration-700 ease-out hover:-translate-y-1 hover:scale-[1.01]"
             />
           </div>

@@ -11,27 +11,27 @@ export default function Barcimed() {
     );
     const processItems = [
         {
-            imageSrc: "/imatges/Barcimed/taskflow.png",
+            imageSrc: "/imatges/Barcimed/taskflow.webp",
             title: "1. Task Flow",
             text: "I created a task flow representing the steps a user goes through to complete a level in the app.",
         },
         {
-            imageSrc: "/imatges/Barcimed/userflow.png",
+            imageSrc: "/imatges/Barcimed/userflow.webp",
             title: "2. User Flow",
             text: "I illustrated the user journeys and information architecture with Figma.",
         },
         {
-            imageSrc: "/imatges/Barcimed/wireframes.png",
+            imageSrc: "/imatges/Barcimed/wireframes.webp",
             title: "3. Wireframes",
             text: "Low-fidelity wireframes to validate hierarchy and navigation.",
         },
         {
-            imageSrc: "/imatges/Barcimed/components.jpg",
+            imageSrc: "/imatges/Barcimed/components.webp",
             title: "4. Components",
             text: "Next, I designed the components, including buttons, cards, illustrations, and other UI elements.",
         },
         {
-            imageSrc: "/imatges/Barcimed/highfid.png",
+            imageSrc: "/imatges/Barcimed/highfid.webp",
             title: "5. High-Fidelity Prototype",
             text: "The high-fidelity prototype has a clean, colourful, minimalist style highlighting the gamified elements.",
         },
@@ -39,22 +39,22 @@ export default function Barcimed() {
 
       const processItems2 = [
         {
-            imageSrc: "/imatges/Barcimed/characters.jpg",
+            imageSrc: "/imatges/Barcimed/characters.webp",
             title: "1. Characters",
             text: "I created the characters with a minimalist vector design in Figma and Illustrator.",
         },
         {
-            imageSrc: "/imatges/Barcimed/scenes.png",
+            imageSrc: "/imatges/Barcimed/scenes.webp",
             title: "2. Scenes",
             text: "The scenes are a hybrid of 3D and 2D sprites, taking references from real-life locations of that period.",
         },
         {
-            imageSrc: "/imatges/Barcimed/scenesetup.png",
+            imageSrc: "/imatges/Barcimed/scenesetup.webp",
             title: "3. Scene setup in Unity",
             text: "I placed all scene elements, including textured 3D environments, 2D assets/sprites, and characters, preparing the scene for animation.",
         },
         {
-            imageSrc: "/imatges/Barcimed/animation.png",
+            imageSrc: "/imatges/Barcimed/animation.webp",
             title: "4. Animation",
             text: "Finally, I animated the camera and characters with rigs, added lip-sync using the uLipSync library, applied special effects, and recorded in stereoscopic 360° mode.",
         }
@@ -91,7 +91,7 @@ export default function Barcimed() {
             <div className="mx-auto w-full max-w-7xl px-6 lg:px-8">
                 <img
                     className="block h-auto w-full"
-                    src="/imatges/Barcimed/public.png"
+                    src="/imatges/Barcimed/public.webp"
                     alt="User persona of Carla, a 22-year-old graphic design student, with her biography, goals, skills, motivations and frustrations"
                 />
             </div>
@@ -119,7 +119,7 @@ export default function Barcimed() {
                         </div>
                         <img
                             className="relative z-10 block h-auto w-full pointer-events-none select-none"
-                            src="/imatges/phone2.png"
+                            src="/imatges/phone2.webp"
                             alt=""
                         />
                     </div>
@@ -136,7 +136,7 @@ export default function Barcimed() {
                         <p className="font-manrope">The visual design is inspired by the natural colours of the city during that period: blues representing the sea, browns for houses and wood, and orange used for contrast. The typography combines a Gothic-style typeface with a pirate-inspired font, along with Futura for readable body text.</p>
                     </div>
                 } />
-            <DoubleImage src1={"/imatges/Barcimed/colors.png"} src2={"/imatges/Barcimed/fonts.png"} alt1={"Barcimed colour palette: teals, orange, beiges, ochre and olive green"} alt2={"Barcimed type scale: Pirata One for headlines and Futura for titles and body text"}></DoubleImage>
+            <DoubleImage src1={"/imatges/Barcimed/colors.webp"} src2={"/imatges/Barcimed/fonts.webp"} alt1={"Barcimed colour palette: teals, orange, beiges, ochre and olive green"} alt2={"Barcimed type scale: Pirata One for headlines and Futura for titles and body text"}></DoubleImage>
             <hr className="space-y-4 border-t border-[#270400]/10" />
             <DetailSection titleh1={"360° Video Production"} rightContent={<p></p>}></DetailSection>
             <ProcessCarousel items={processItems2}></ProcessCarousel>
@@ -157,7 +157,7 @@ export default function Barcimed() {
                         </div>
                         <img
                             className="relative z-10 block h-auto w-full pointer-events-none select-none"
-                            src="/imatges/phone.png"
+                            src="/imatges/phone.webp"
                             alt=""
                         />
                     </div>
